@@ -11,3 +11,6 @@ Flight::route('/', function () {
     Flight::render('home', ['categories' => liste_categories()]);
 });
 
+Flight::route('/produits', function () {
+    Flight::render('produits', ['categories' => liste_categories(), 'produits' => tous_les_produits(), 'activeCategory' => null]);
+});

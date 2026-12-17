@@ -20,3 +20,12 @@ Flight::route('/categorie/@id:[0-9]+', function ($id) {
     if (!$categorie) { Flight::notFound(); return; }
     Flight::render('produits', ['categories' => liste_categories(), 'produits' => produits_par_categorie($id), 'activeCategory' => (int)$id]);
 });
+
+
+Flight::route('/produit/@id:[0-9]+', function ($id) {
+    $produit = fiche_produit($id);
+    if (!$produit) { Flight::notFound(); return; }
+    Flight::render('fiche', ['produit' => $produit, 'autres' => produits_similaires($id, $produit['categorie_id'], 3)]);
+});
+Flight::start();
+

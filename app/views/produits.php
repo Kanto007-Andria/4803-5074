@@ -58,6 +58,31 @@ a:hover{color:#B4472B}
 <a href="#" aria-label="Page suivante" style="width:48px;height:48px;border-radius:50%;border:1.5px solid #1F1B16;display:flex;align-items:center;justify-content:center">→</a>
 </nav>
 </section>
+<section style="max-width:1280px;margin:0 auto;padding:72px 40px">
+<div style="background:#4F5B3A;color:#F5EFE6;border-radius:28px;padding:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:48px;align-items:center">
+<div style="display:flex;flex-direction:column;gap:22px">
+<span style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#E9C9A8">Maroquinerie</span>
+<h2 style="margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:52px;line-height:1.08;letter-spacing:-.02em">Sacs en cuir, <em>nouvelle collection.</em></h2>
+<p style="margin:0;max-width:420px;font-size:17px">Plus de 304 produits, des modèles différents pour chaque occasion, du quotidien à la soirée.</p>
+<a href="#" style="align-self:flex-start;background:#F5EFE6;color:#1F1B16;border-radius:999px;padding:15px 30px;font-weight:700">Découvrir</a>
+</div>
+<div style="display:flex;gap:20px">
+<img src="/assets/images/explore-image-01.jpg" alt="Sac matelassé noir et accessoires" style="flex:1;min-width:0;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 0 0">
+<img src="/assets/images/explore-image-02.jpg" alt="Femme en combinaison bleue avec un sac" style="flex:1;min-width:0;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 0 0;margin-top:48px">
+</div>
+</div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:40px 40px 112px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:24px">
+<h2 style="margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:60px;line-height:1.05;letter-spacing:-.025em;max-width:760px">Abonnez-vous et recevez <em style="color:#B4472B">30 % de réduction.</em></h2>
+<p style="margin:0;color:#4A433A;max-width:460px">Une lettre de temps en temps : nouveautés, ventes privées et coulisses de la boutique.</p>
+<form style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;width:100%;max-width:560px">
+<label for="mail-a" style="position:absolute;left:-9999px">Adresse e-mail</label>
+<input id="mail-a" type="email" placeholder="votre@email.com" style="flex:1 1 280px;min-width:0;height:56px;box-sizing:border-box;border:1.5px solid #1F1B16;border-radius:999px;background:transparent;padding:0 24px;font:inherit;font-size:16px;color:#1F1B16">
+<button type="button" style="height:56px;background:#1F1B16;color:#F5EFE6;border:0;border-radius:999px;padding:0 32px;font:inherit;font-weight:700;font-size:16px;cursor:pointer">Je m'abonne</button>
+</form>
+</section>
+
 
 <footer id="contact" style="background:#1F1B16;color:#E8E0D2">
 <div style="max-width:1280px;margin:0 auto;padding:80px 40px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:40px">

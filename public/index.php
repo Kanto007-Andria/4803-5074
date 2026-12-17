@@ -14,3 +14,9 @@ Flight::route('/', function () {
 Flight::route('/produits', function () {
     Flight::render('produits', ['categories' => liste_categories(), 'produits' => tous_les_produits(), 'activeCategory' => null]);
 });
+
+Flight::route('/categorie/@id:[0-9]+', function ($id) {
+    $categorie = categorie_par_id($id);
+    if (!$categorie) { Flight::notFound(); return; }
+    Flight::render('produits', ['categories' => liste_categories(), 'produits' => produits_par_categorie($id), 'activeCategory' => (int)$id]);
+});
